@@ -16,8 +16,7 @@ api.request(options);
 ## URL'ы
 ### GET /api/place/{id}
 
-> GET /api/place/42
-
+GET /api/place/42
 ```json
 {
     "id": 42,
@@ -28,4 +27,27 @@ api.request(options);
 ```
 ```js
 api.read('place', 42, function(data) {});
+```
+
+### GET /api/search?query={query}
+
+GET /api/search?query=foo
+```json
+[
+    {
+        "id": 42,
+        "name": "Зона отдыха",
+        "description": "Пространство, в котором можно отдохнуть.",
+        "location": [12.3456, 98.7654]
+    },
+    {
+        "id": 43,
+        "name": "Кофе-поинт",
+        "description": "Хватит ломать кофе-машину!",
+        "location": [12.3456, 98.7654]
+    }
+]
+```
+```js
+api.read('search', {query: 'foo'}, function(data) {});
 ```
