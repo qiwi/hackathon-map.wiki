@@ -1,1 +1,1 @@
-Welcome to the hackathon-map wiki!
+Welcome to the hackathon-map wiki where the cool kids play!
