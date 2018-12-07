@@ -8,7 +8,7 @@ Welcome to the hackathon-map wiki where the cool kids play!
 * масштабирование,
 * скроллинг колесом,
 * планы с 1 по 7-й этаж.
-
+ 
 ### 2. Отображение объектов
 
 Есть: 
